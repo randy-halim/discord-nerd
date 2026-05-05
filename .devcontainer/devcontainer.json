@@ -11,7 +11,7 @@
 			"version": "latest",
 			"dockerDashComposeVersion": "none"
 		},
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"nodeGypDependencies": true,
 			"version": "lts",
 			"nvmVersion": "latest"
